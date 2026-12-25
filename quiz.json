@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "external-content-pilot",
+  "title": "External content test quiz",
+  "description": "Synthetic demonstration only; not exam or patient data.",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Which prefix means before?",
+      "options": [
+        "post-",
+        "pre-",
+        "anti-",
+        "epi-"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pre- means before."
+    },
+    {
+      "id": "q2",
+      "prompt": "Which suffix denotes the study of a subject?",
+      "options": [
+        "-itis",
+        "-algia",
+        "-logy",
+        "-ectomy"
+      ],
+      "correctIndex": 2,
+      "explanation": "-logy means study of."
+    }
+  ]
+}
